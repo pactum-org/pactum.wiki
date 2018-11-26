@@ -1,0 +1,7 @@
+- [ ] Test elements .accept(visitor) methods.
+- [ ] Support for version selectors (Versions should be specified on HTTP header, path, or custom fields)
+- [ ] Stabilize the way we work with path parameters.
+- [ ] Support for Authorization and Authentication Specifications.
+- [ ] Support for extensions.
+- [ ] Behaviors
+- [ ] Test behavior for urls with parameters
